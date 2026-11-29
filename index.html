@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>「AIの任せすぎ点検」の使い方</title>
+<style>
+  :root { --地: #f7f5f0; --字: #23282b; --薄い字: #55606a; --線: #d9d4c7; --見出し: #2f5d50; --枠: #ffffff; }
+  body { margin: 0; background: var(--地); color: var(--字); font-family: "BIZ UDPGothic", "BIZ UDPゴシック", Meiryo, "メイリオ", sans-serif; line-height: 1.8; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 26px; margin: 8px 0 4px; color: var(--見出し); }
+  .版 { color: var(--薄い字); font-size: 14px; margin: 0 0 20px; }
+  section { background: var(--枠); border: 1px solid var(--線); border-radius: 10px; padding: 14px 18px; margin: 14px 0; }
+  h2 { font-size: 19px; margin: 0 0 6px; color: var(--見出し); }
+  p { margin: 6px 0; }
+  ul, ol { margin: 6px 0; padding-left: 1.4em; }
+  li { margin: 3px 0; }
+  .注意 { border-left: 5px solid #b5651d; }
+  .小さい { font-size: 14px; color: var(--薄い字); }
+</style>
+</head>
+<body>
+<main>
+  <h1>「AIの任せすぎ点検」の使い方</h1>
+  <p class="版">2026年11月版。Windows 11 のパソコン用です。</p>
+
+  <section>
+    <h2>1. どんなアプリか</h2>
+    <p>このパソコンの AI（Claude Code・ChatGPT のアプリ・Claude のアプリ）に、何ができる設定になっているかを一覧で表示します。心配な所だけ、スイッチで閉められます。もう一度押すと元に戻ります。</p>
+    <p>ただし、スイッチをオンにしても防げないことがあります。何が防げないかは、「詳しく」で確かめられます。</p>
+  </section>
+
+  <section>
+    <h2>2. インストール</h2>
+    <p>受け取った Microsoft Store のリンクを開き、「入手」を押します。インストールが終わったら、スタートメニューの「AIの任せすぎ点検」から開きます。</p>
+  </section>
+
+  <section>
+    <h2>3. はじめて開いた時</h2>
+    <p>開くと、このパソコンの設定を読み取り、「はじめに」の画面が出ます。ここには、このアプリが何を読み取り何を変更するか、外部に送信しないこと、すべては防げないこと、見本で試せることが書いてあります。読んだら、どちらかのボタンを押してください。</p>
+    <ul>
+      <li>「見本で試す」：見本の設定で試せます。このパソコンの設定は変更しません。</li>
+      <li>「はじめる」：このパソコンの設定を、スイッチで変えられるようになります。</li>
+    </ul>
+    <p>ボタンを押すまでは、読み取るだけで何も書き込みません。押した時に、「はじめに」を読んだ印を「.ai-makasesugi」フォルダに保存します。</p>
+  </section>
+
+  <section>
+    <h2>4. 画面の見方</h2>
+    <p>「ファイル」「パスワード・APIキー」「メール・外部サービス」「AIの動作環境」の4つの見出しの下に、項目が並びます。各行には、項目の名前、スイッチ、「詳しく」ボタンがあります。</p>
+    <p>「詳しく」を押すと、いまの状態、オンにすると止まる作業、オンにしても防げないことが表示されます。</p>
+    <p>画面上部のタブを「Claude・ChatGPT のアプリ」に切り替えると、そちらの設定も確認できます。</p>
+  </section>
+
+  <section>
+    <h2>5. スイッチで閉める</h2>
+    <ol>
+      <li>閉めたい項目のスイッチを押します。</li>
+      <li>確認の画面に、止まる作業などが表示されます。よければ「オンにする」を押します。</li>
+    </ol>
+    <p>設定で止める項目は、進行中の Claude Code の会話にもすぐ反映されます。AI への指示で止める項目が有効になるのは、次に始める会話からです。どちらの項目かは、確認の画面で分かります。</p>
+    <p>スイッチを押すだけでは設定できない項目には、「AIと一緒に設定」ボタンがあります。指示文をコピーして Claude Code などに貼り付け、AI と一緒に設定します。</p>
+    <ul>
+      <li>ChatGPT のアプリ：「閉められる所」に並ぶ項目を、スイッチで切り替えられます（見本を試している間は押せません）。</li>
+      <li>Claude のアプリ：状態を表示するだけです。設定を変える場所は「詳しく」でご案内します。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. 元に戻す</h2>
+    <ul>
+      <li>同じスイッチをもう一度押すと、オフになって元に戻ります。</li>
+      <li>「すべて元に戻す」を押すと、このアプリで変更した所をまとめて元に戻します。戻せなかったものがあれば、その理由を表示します。</li>
+    </ul>
+    <p>元に戻すと、設定の中身は元どおりになります。ファイルの書式だけがそろえられた時なども、画面でお知らせします。</p>
+  </section>
+
+  <section>
+    <h2>7. アンインストール</h2>
+    <ol>
+      <li>先に「すべて元に戻す」を押します。</li>
+      <li>Windows の「設定」→「アプリ」→「インストールされているアプリ」から、「AIの任せすぎ点検」をアンインストールします。</li>
+    </ol>
+    <p>「すべて元に戻す」を押さずにアンインストールすると、閉めた設定はそのまま残ります。記録も残るので、再インストールして「すべて元に戻す」を押せば元に戻せます。記録は、ユーザーフォルダ（C:\Users\〈ユーザー名〉）の「.ai-makasesugi」フォルダにあります。</p>
+  </section>
+
+  <section>
+    <h2>8. 困った時</h2>
+    <ul>
+      <li>設定を読み取れなかった時は、画面にその理由と対処のしかたが表示されます。まず「再読み込み」を押してください。</li>
+      <li>それでも解決しない時は、メールでお問い合わせください：shosoku.seisaku.shitsu@gmail.com</li>
+      <li>どんな操作をした時に、画面に何と表示されたかを書いていただけると、早くお答えできます。</li>
+    </ul>
+  </section>
+
+  <section class="注意">
+    <h2>9. 会社のパソコンでは</h2>
+    <p>会社のパソコンにインストールする前に、社内のルールを確認してください。会社などが管理する設定（管理者設定）は、あるかどうかを見るだけで、変更しません。</p>
+  </section>
+
+  <section>
+    <h2>10. 対象外のもの</h2>
+    <ul>
+      <li>WSL 上で動かしている Claude Code</li>
+      <li>ブラウザ版の ChatGPT・Claude</li>
+      <li>Mac・Linux のパソコン</li>
+    </ul>
+    <p class="小さい">Claude・Claude Code は Anthropic の、ChatGPT は OpenAI の製品です。このアプリは、これらの会社とは関係がありません。</p>
+  </section>
+  <p style="margin:20px 0 0;font-size:14px;"><a href="privacy.html" style="color:#1f5fa8;">個人情報の取り扱い</a>　／　お問い合わせ：shosoku.seisaku.shitsu@gmail.com</p>
+</main>
+</body>
+</html>
